@@ -1,0 +1,7 @@
+# ULTRAMAN TCG“風” テンプレ（60枚想定）
+name,cost,faction,type,power,guard,keyword,text,image,notes
+Hero_A,2,Hero,Unit,2000,1,,"",
+Kaiju_A,3,Kaiju,Unit,3000,0,,"",
+Beam_Charge,1,Neutral,Skill,0,0,,"draw(1)",
+Defense_Mode,2,Hero,Item,0,0,,"hit(+1)",
+# …（合計60行に調整して使ってね）

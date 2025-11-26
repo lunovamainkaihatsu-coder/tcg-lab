@@ -1,0 +1,12 @@
+name,cost,color,type,power,hit,text,image
+Leader Alpha,0,Red,Leader,0,0,,
+Soldier A,1,Red,Unit,1000,1,"",
+Soldier B,1,Red,Unit,1000,1,"draw(1)",
+Soldier C,2,Red,Unit,2000,1,"buff +1000power",
+Soldier D,2,Red,Unit,2000,1,"hit(+1)",
+Booster X,1,Red,Item,0,0,"lane_buff(1,+1000); add_resource(1)",
+Blaster Y,2,Red,Skill,0,0,"ping(1)",
+Soldier E,3,Red,Unit,3000,2,"",
+Soldier F,3,Red,Unit,3000,1,"draw(1)",
+Soldier G,4,Red,Unit,4000,2,""
+# ↑ 実運用はプリセットに合わせて 40 or 60 行に調整してね

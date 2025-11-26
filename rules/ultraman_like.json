@@ -1,0 +1,16 @@
+{
+  "display_name": "ULTRAMAN風 / 1レーン・ターン資源＋サポート2枠",
+  "deck_size": 60,
+  "leader_required": false,
+  "colors_restriction": "none",
+  "lanes": 1,
+  "starting_hand": 7,
+  "max_hand": 7,
+  "resource_mode": "turn_number",
+  "damage_to_win": 20,
+  "mulligan_full_redraw": true,
+  "zone_config": {
+    "player": ["lanes:1", "support:2"],
+    "ui_layout": "centered"
+  }
+}

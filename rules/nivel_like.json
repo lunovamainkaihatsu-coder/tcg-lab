@@ -1,0 +1,16 @@
+{
+  "display_name": "NIV風 / 3レーン・ダメージ=資源",
+  "deck_size": 40,
+  "leader_required": true,
+  "colors_restriction": "same_as_leader",
+  "lanes": 3,
+  "starting_hand": 8,
+  "max_hand": 10,
+  "resource_mode": "damage_plus_level",
+  "damage_to_win": 10,
+  "mulligan_full_redraw": true,
+  "zone_config": {
+    "player": ["lanes:3"],
+    "ui_layout": "wide"
+  }
+}

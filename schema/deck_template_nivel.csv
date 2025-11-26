@@ -1,0 +1,10 @@
+# NIVEL ARENA“風” テンプレ（40枚想定）
+name,cost,color,type,power,hit,text,image,notes
+LeaderName,0,Red,Leader,0,0,,"data/images/_placeholder.png","リーダーは1枚想定"
+Unit_001,1,Red,Unit,1000,1,"",
+Unit_002,1,Red,Unit,1000,1,"draw(1)",
+Unit_003,2,Red,Unit,2000,1,"buff +1000power",
+Unit_004,2,Red,Unit,2000,1,"hit(+1)",
+Item_001,1,Red,Item,0,0,"lane_buff(1,+1000); add_resource(1)",
+Skill_001,2,Red,Skill,0,0,"ping(1)",
+# …（合計40行に調整して使ってね）
